@@ -1,0 +1,5 @@
+# Old design's files stay in git but are not published
+assets
+style.css
+mediaqueries.css
+script.js

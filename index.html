@@ -1,271 +1,130 @@
 <!DOCTYPE html>
 <html lang="en">
-
 <head>
-  <meta charset="UTF-8" />
-  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>My Portfolio</title>
-
-  <!-- Stylesheets -->
-  <link rel="stylesheet" href="style.css" />
-  <link rel="stylesheet" href="mediaqueries.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mohamed Al-Saedi — Aeronautical Engineer, founder of AeroFlow</title>
+  <meta name="description" content="Mohamed Al-Saedi is an aeronautical engineer who runs AeroFlow, an AI voice agency. Fly the live wind tunnel.">
+  <meta property="og:title" content="Mohamed Al-Saedi — Air lifts wings. It carries voices too.">
+  <meta property="og:description" content="Aeronautical engineer. Founder of AeroFlow, an AI voice agency.">
+  <meta property="og:url" content="https://moh.run/">
+  <meta property="og:image" content="https://moh.run/img/me.jpg">
+  <meta name="theme-color" content="#06080b">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@600;800;900&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="site.css">
 </head>
-
 <body>
+  <a class="skip" href="#profile">Skip to content</a>
 
-  <!-- Background video -->
-  <div id="video-bg" aria-hidden="true">
-    <video autoplay muted loop playsinline>
-      <source src="./assets/jet.mp4" type="video/mp4" />
-    </video>
-    <div class="video-overlay"></div>
-  </div>
-
-  <!-- Desktop Navigation -->
-  <nav id="desktop-nav">
-    <div class="logo">Mohamed Osama</div>
-    <ul class="nav-links">
-      <li><a href="#about">About</a></li>
-      <li><a href="#experience">Experience</a></li>
-      <li><a href="#projects">Projects</a></li>
-      <li><a href="#contact">Contact</a></li>
-    </ul>
-  </nav>
-
-  <!-- Hamburger Navigation -->
-  <nav id="hamburger-nav">
-    <div class="logo">Mohamed</div>
-    <div class="hamburger-menu">
-      <div class="hamburger-icon" onclick="toggleMenu()">
-        <span></span>
-        <span></span>
-        <span></span>
-      </div>
-      <ul class="menu-links">
-        <li><a href="#about" onclick="toggleMenu()">About</a></li>
-        <li><a href="#experience" onclick="toggleMenu()">Experience</a></li>
-        <li><a href="#projects" onclick="toggleMenu()">Projects</a></li>
-        <li><a href="#contact" onclick="toggleMenu()">Contact</a></li>
-      </ul>
-    </div>
-  </nav>
-
-  <!-- Profile Section -->
-  <section id="profile">
-    <div class="section__pic-container animate-hero" style="animation-delay: 0s;">
-      <img src="./assets/IMG_9566.png" alt="Mohamed Osama profile picture" />
-    </div>
-    <div class="section__text">
-      <p class="section__text__p1 animate-hero" style="animation-delay: 0.15s;">Hello, I'm</p>
-      <h1 class="title animate-hero" style="animation-delay: 0.3s;">Mohamed Osama</h1>
-      <p class="section__text__p2 animate-hero" style="animation-delay: 0.45s;">Full Stack Developer</p>
-
-      <div class="btn-container animate-hero" style="animation-delay: 0.6s;">
-        <a href="./assets/resume.pdf" class="btn btn-color-2" target="_blank">Download CV</a>
-        <a href="#contact" class="btn btn-color-1">Contact Info</a>
-      </div>
-
-      <div id="socials-container" class="animate-hero" style="animation-delay: 0.75s;">
-        <a href="https://www.instagram.com/8r4b/" target="_blank">
-          <img src="./assets/insta.png" alt="Instagram profile" class="icon" />
-        </a>
-        <a href="https://github.com/8r4b" target="_blank">
-          <img src="./assets/github.png" alt="GitHub profile" class="icon" />
-        </a>
-      </div>
-    </div>
-  </section>
-
-  <!-- About Section -->
-  <section id="about">
-    <p class="section__text__p1 reveal">Get To Know More</p>
-    <h1 class="title reveal">About Me</h1>
-    <div class="section-container">
-
-      <div class="about-details-container">
-        <div class="about-containers">
-          <div class="details-container reveal">
-            <img src="./assets/experience.png" alt="Experience icon" class="icon" />
-            <h3>Experience</h3>
-            <p>2+ years <br />Full Stack Development</p>
-          </div>
-          <div class="details-container reveal">
-            <img src="./assets/education.png" alt="Education icon" class="icon" />
-            <h3>Education</h3>
-            <p>B.Sc. in Aeronautical Engineering<br />University of Baghdad</p>
-          </div>
-        </div>
-        <div class="text-container reveal">
-          <p>
-            I’m a passionate Full Stack Engineer and AI Engineer with a strong foundation in both frontend and backend
-            development. I specialize in creating intelligent, scalable applications that blend beautiful user
-            experiences with powerful machine learning capabilities. From building APIs and databases to deploying AI
-            models and crafting intuitive UIs, I thrive at the intersection of software engineering and artificial
-            intelligence.
-          </p>
-        </div>
-      </div>
-    </div>
-    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href=’./#experience’" />
-  </section>
-
-  <!-- Experience Section -->
-  <section id="experience">
-    <p class="section__text__p1 reveal">Explore My</p>
-    <h1 class="title reveal">Experience</h1>
-    <div class="experience-details-container">
-      <div class="about-containers">
-        <div class="details-container reveal">
-          <h2 class="experience-sub-title">Frontend Development</h2>
-          <div class="article-container">
-            <article><img src="./assets/checkmark.png" alt="icon" class="icon" />
-              <div>
-                <h3>HTML</h3>
-                <p>Experienced</p>
-              </div>
-            </article>
-            <article><img src="./assets/checkmark.png" alt="icon" class="icon" />
-              <div>
-                <h3>CSS</h3>
-                <p>Experienced</p>
-              </div>
-            </article>
-            <article><img src="./assets/checkmark.png" alt="icon" class="icon" />
-              <div>
-                <h3>JavaScript</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-            <article><img src="./assets/checkmark.png" alt="icon" class="icon" />
-              <div>
-                <h3>React</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-            <article><img src="./assets/checkmark.png" alt="icon" class="icon" />
-              <div>
-                <h3>Material UI</h3>
-                <p>Basic</p>
-              </div>
-            </article>
-          </div>
-        </div>
-        <div class="details-container reveal">
-          <h2 class="experience-sub-title">Backend Development</h2>
-          <div class="article-container">
-            <article><img src="./assets/checkmark.png" alt="icon" class="icon" />
-              <div>
-                <h3>PostgreSQL</h3>
-                <p>Experienced</p>
-              </div>
-            </article>
-            <article><img src="./assets/checkmark.png" alt="icon" class="icon" />
-              <div>
-                <h3>FastAPI</h3>
-                <p>Experienced</p>
-              </div>
-            </article>
-            <article><img src="./assets/checkmark.png" alt="icon" class="icon" />
-              <div>
-                <h3>Git</h3>
-                <p>Intermediate</p>
-              </div>
-            </article>
-          </div>
-        </div>
-      </div>
-    </div>
-    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#projects'" />
-  </section>
-
-  <!-- Projects Section -->
-  <section id="projects">
-    <p class="section__text__p1 reveal">Browse My Recent</p>
-    <h1 class="title reveal">Projects</h1>
-    <div class="experience-details-container">
-      <div class="about-containers">
-        <div class="details-container color-container reveal">
-          <div class="article-container">
-            <img src="./assets/first_project.jpeg" alt="Project 1" class="project-img" />
-          </div>
-          <h2 class="experience-sub-title project-title">Face Rec.</h2>
-          <div class="btn-container">
-            <a href="https://github.com/8r4b/demo " target=_blank" class="btn btn-color-2 project-btn">GitHub</a>
-            <a href="https://demo-seven-psi.vercel.app/" target="_blank" class="btn btn-color-2 project-btn">Live Demo</a>
-          </div>
-        </div>
-
-        <div class="details-container color-container reveal">
-          <div class="article-container">
-            <img src="./assets/second_project.jpg" alt="Project 2" class="project-img" />
-          </div>
-          <h2 class="experience-sub-title project-title">Smart Chatbot</h2>
-          <div class="btn-container">
-            <a href="https://github.com/8r4b/multi-pdf-chatbot" target="_blank"
-              class="btn btn-color-2 project-btn">GitHub</a>
-            <a href="https://4q3wdnkveercj3zvtxhkza.streamlit.app/" target="_blank"
-              class="btn btn-color-2 project-btn">Live Demo</a>
-          </div>
-        </div>
-
-        <div class="details-container color-container reveal">
-          <div class="article-container">
-            <img src="./assets/third_project.png" alt="Project 3" class="project-img" />
-          </div>
-          <h2 class="experience-sub-title project-title">Quiz App</h2>
-          <div class="btn-container">
-            <a href="https://github.com/8r4b/Quiz" target="_blank" class="btn btn-color-2 project-btn">GitHub</a>
-            <a href="https://quiz-hua6.vercel.app/" target="_blank" class="btn btn-color-2 project-btn">Live Demo</a>
-          </div>
-        </div>
-
-        <div class="details-container color-container reveal">
-          <div class="article-container">
-            <img src="./assets/Resume_Analyzer.png" alt="Project 2" class="project-img" />
-          </div>
-          <h2 class="experience-sub-title project-title">Resume Analyzer</h2>
-          <div class="btn-container">
-            <a href="https://github.com/8r4b/skills" target="_blank"
-              class="btn btn-color-2 project-btn">GitHub</a>
-            <a href="https://skills-five-nu.vercel.app/" target="_blank"
-              class="btn btn-color-2 project-btn">Live Demo</a>
-          </div>
-        </div>
-
-      </div>
-    </div>
-    <img src="./assets/arrow.png" alt="Arrow icon" class="icon arrow" onclick="location.href='./#contact'" />
-  </section>
-
-  <!-- Contact Section -->
-  <section id="contact">
-    <p class="section__text__p1 reveal">Get in Touch</p>
-    <h1 class="title reveal">Contact Me</h1>
-    <div class="contact-info-upper-container reveal">
-      <div class="contact-info-container">
-        <img src="./assets/email.png" alt="Email icon" class="icon contact-icon email-icon" />
-        <p><a href="mailto:mohamedalsaedi1999@gmail.com">mohamedalsaedi1999@gmail.com</a></p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer>
-    <nav>
-      <div class="nav-links-container">
-        <ul class="nav-links">
-          <li><a href="#about">About</a></li>
-          <li><a href="#experience">Experience</a></li>
-          <li><a href="#projects">Projects</a></li>
-          <li><a href="#contact">Contact</a></li>
-        </ul>
-      </div>
+  <header class="bar">
+    <a class="mark" href="#top">M. AL&#8209;SAEDI</a>
+    <nav aria-label="Main">
+      <a href="#profile">Engineer</a>
+      <a href="#aeroflow">AeroFlow</a>
+      <a href="#contact">Contact</a>
     </nav>
-    <p>Copyright &#169; 2025 Mohamed Osama. All Rights Reserved.</p>
-  </footer>
+  </header>
 
-  <script src="script.js"></script>
+  <main id="top">
+    <!-- ── Wind tunnel ───────────────────────────── -->
+    <section class="tunnel" aria-labelledby="headline">
+      <canvas id="flow" role="img" aria-label="Live simulation of smoke flowing around a wing. Change the angle of attack with the slider below."></canvas>
+
+      <div class="hero">
+        <p class="kicker">Mohamed Al-Saedi · Aeronautical engineer · Founder, AeroFlow</p>
+        <h1 id="headline">Air lifts wings.<br><em>It carries voices too.</em></h1>
+        <p class="lede">I studied how to shape the first. Now I build AI voice agents that handle the second.</p>
+      </div>
+
+      <div class="console">
+        <label class="pitch">
+          <span>Angle of attack <output id="aoaOut">6.0°</output></span>
+          <input id="aoa" type="range" min="-8" max="24" step="0.5" value="6">
+        </label>
+        <dl class="readout">
+          <div><dt>Lift coeff.</dt><dd id="clOut">0.00</dd></div>
+          <div><dt>Flow</dt><dd id="stateOut">Attached</dd></div>
+        </dl>
+        <button id="mic" type="button" aria-pressed="false">
+          <span class="dot" aria-hidden="true"></span><span id="micText">Speak into the tunnel</span>
+        </button>
+        <p class="hint" id="hint">Drag the air to pitch the wing. Push past 15° and watch it stall.</p>
+      </div>
+    </section>
+
+    <!-- ── Engineer ──────────────────────────────── -->
+    <section class="sheet" id="profile">
+      <p class="tag">Sheet 01 — The engineer</p>
+      <div class="profile">
+        <figure class="portrait">
+          <img src="img/me.jpg" alt="Mohamed Al-Saedi giving a thumbs up at a hackathon" width="1065" height="1100" loading="lazy">
+          <figcaption>FIG. 1 — Test subject, cooperative.</figcaption>
+        </figure>
+        <div>
+          <h2>Trained on airframes.<br>Working in software.</h2>
+          <p>Aeronautical engineering teaches you to distrust anything you haven't tested. I carry that into software: build the system, push it until it breaks, fix what broke, then ship it.</p>
+          <dl class="spec">
+            <div><dt>Degree</dt><dd>B.Sc. Aeronautical Engineering, University of Baghdad</dd></div>
+            <div><dt>Flight project</dt><dd>A UAV for fire detection</dd></div>
+            <div><dt>Voice &amp; automation</dt><dd>Vapi · n8n · GoHighLevel</dd></div>
+            <div><dt>Full stack</dt><dd>FastAPI · PostgreSQL · React · JavaScript</dd></div>
+            <div><dt>Based in</dt><dd>Iraq, working remotely</dd></div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── AeroFlow ──────────────────────────────── -->
+    <section class="agency" id="aeroflow">
+      <p class="tag">Sheet 02 — The agency</p>
+      <div class="agency-head">
+        <img src="img/aeroflow-wing.png" alt="AeroFlow wing logo" width="512" height="512" loading="lazy">
+        <h2>AeroFlow</h2>
+      </div>
+      <p class="agency-lede">AI voice agents that answer the phone, ask the right questions and book the meeting. In Arabic or English, at 3 a.m. too.</p>
+
+      <h3 class="plan-title">One call, flown from takeoff to landing</h3>
+      <div class="profile-plot" id="plot">
+        <svg viewBox="0 0 1000 260" preserveAspectRatio="none" aria-hidden="true">
+          <path class="route-bg" d="M10 240 C 110 240 150 70 270 62 L 700 62 C 830 62 870 240 990 240"/>
+          <path class="route" id="route" d="M10 240 C 110 240 150 70 270 62 L 700 62 C 830 62 870 240 990 240"/>
+        </svg>
+        <span class="plane" id="plane" aria-hidden="true"></span>
+      </div>
+      <ol class="legs">
+        <li><b>Ring</b><span>A lead calls, or fills in a form and gets called back.</span></li>
+        <li><b>Greet</b><span>The agent answers in the caller's language.</span></li>
+        <li><b>Qualify</b><span>Budget, decision maker, need, timing. One question at a time.</span></li>
+        <li><b>Book</b><span>A day and time get agreed on the call.</span></li>
+        <li><b>Log</b><span>The CRM is updated without anyone typing.</span></li>
+        <li><b>Follow up</b><span>WhatsApp keeps the door open.</span></li>
+      </ol>
+
+      <div class="actions">
+        <a class="btn solid" href="https://wa.me/9647736360937" target="_blank" rel="noopener">Message on WhatsApp</a>
+        <a class="btn" href="https://aeroflow.app" target="_blank" rel="noopener">Visit aeroflow.app</a>
+      </div>
+    </section>
+
+    <!-- ── Contact ───────────────────────────────── -->
+    <section class="land" id="contact">
+      <p class="tag">Sheet 03 — Final approach</p>
+      <h2>Cleared to land.</h2>
+      <p>Have calls going unanswered, or a system that needs an engineer? Write to me.</p>
+      <a class="mail" href="mailto:mohamedalsaedi1999@gmail.com">mohamedalsaedi1999@gmail.com</a>
+      <ul class="socials">
+        <li><a href="https://wa.me/9647736360937" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="https://github.com/8r4b" target="_blank" rel="noopener">GitHub</a></li>
+        <li><a href="https://www.instagram.com/8r4b/" target="_blank" rel="noopener">Instagram</a></li>
+        <li><a href="https://www.linkedin.com/company/aeroflow-ai/" target="_blank" rel="noopener">AeroFlow on LinkedIn</a></li>
+      </ul>
+      <footer>© 2026 Mohamed Al-Saedi · moh.run · The wind tunnel is an idealised 2D flow model, not a certified one.</footer>
+    </section>
+  </main>
+
+  <script src="tunnel.js"></script>
+  <script src="site.js"></script>
 </body>
-
 </html>
