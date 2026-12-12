@@ -113,6 +113,42 @@ figcaption { padding-top: .75rem; }
 .socials { list-style: none; display: flex; flex-wrap: wrap; gap: .5rem 2rem; }
 footer { margin-top: 5rem; border-top: 1px solid var(--ink); padding-top: 1rem; }
 
+/* ── Laptops: wide but short, so size by screen height and let each section fit ── */
+@media (min-width: 901px) and (max-height: 1000px) {
+  .sheet, .agency, .land { padding-block: clamp(4.5rem, 11vh, 7rem) clamp(2.5rem, 7vh, 5rem); }
+  .tag { margin-bottom: clamp(1rem, 4vh, 3rem); }
+  h2 { font-size: min(7vw, 11vh); }
+  .profile { grid-template-columns: auto minmax(0, 1fr); }
+  .portrait img { width: auto; height: min(62vh, 36vw); }
+  .profile h2 { font-size: min(5vw, 8.5vh); }
+  .spec { margin-top: clamp(1rem, 3vh, 2.5rem); }
+  .spec div { padding: clamp(.4rem, 1.2vh, .8rem) 0; }
+  .agency { display: grid; grid-template-columns: auto minmax(0, 1fr); column-gap: 3rem; align-items: center; padding-bottom: 2rem; }
+  .agency > * { grid-column: 1 / -1; }
+  .agency > .agency-head { grid-column: 1; }
+  .agency > .agency-lede { grid-column: 2; margin: 0; font-size: 1.15rem; }
+  .agency-head img { width: min(8rem, 12vh); }
+  .agency-head h2 { font-size: min(9vw, 16vh); }
+  .plan-title { margin-top: clamp(1rem, 4vh, 3rem); }
+  .profile-plot { height: min(22vw, 17vh); }
+  .legs span { line-height: 1.4; display: block; }
+  .legs { margin-top: 1.25rem; }
+  .legs b { font-size: 1.5rem; }
+  .actions { margin-top: clamp(1.25rem, 4vh, 3rem); }
+  .land h2 { font-size: min(12vw, 20vh); }
+  .mail { margin: clamp(1rem, 3vh, 2.5rem) 0; font-size: min(5vw, 8vh); }
+  footer { margin-top: clamp(1.5rem, 6vh, 5rem); }
+}
+@media (min-width: 901px) and (max-height: 700px) {
+  .tunnel { min-height: 100svh; }
+  .hero { top: 4.5rem; }
+  .kicker { margin-bottom: .6rem; }
+  h1 { font-size: min(9vw, 13vh); }
+  .lede { margin-top: .7rem; }
+  .console { bottom: .75rem; }
+  .hint { display: none; }
+}
+
 /* ── Small screens ── */
 @media (max-width: 900px) {
   .profile { grid-template-columns: 1fr; }
